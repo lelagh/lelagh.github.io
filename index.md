@@ -1,9 +1,3 @@
-### [lelagh.github.io](https://lelagh.github.io)
-
-## Sile's AwakeCE Tools
-
-These are here because they're useful to me, possibly also, dear reader, they will be useful to you:
-
 * [Colour Code Preview](https://lelagh.github.io/awakemud-strings/)
   
   See what restrings (and descriptions!) will look like with colour codes before using karma on them.
